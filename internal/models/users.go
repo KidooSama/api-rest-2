@@ -8,6 +8,9 @@ type User struct {
 	Email string
 }
 type CreateUserRequest struct {
-	Name  string
-	Email string
+	Name  string `json:"name"`
+	Email string `json:"email"`
+}
+type CreateUserResponse struct {
+	NewUserID uuid.UUID `json:"newUserId"`
 }
